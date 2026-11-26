@@ -1,4 +1,46 @@
-# DataMuni Perú · Sistema visual v6 (vigente)
+# DataMuni Perú · Sistema visual v8 (vigente)
+
+> 26/11/2026. Paleta azul noche / teal / cian, más tecnológica y menos institucional, a partir de una
+> imagen de referencia y una guía de diseño del autor. Sustituye a la v7. Estructura, tipografía y
+> reglas de datos sin cambios; el bloque de Power BI no se toca.
+
+- **Variables base** (`:root`): `--color-primary-dark #061B2D` (azul noche), `--color-primary #087E80`
+  (teal), `--color-accent #32D6D9` (cian), `--color-background-light #F4F8FC` (blanco frío),
+  `--color-highlight #F5C451` (dorado), `--color-secondary-accent #786BFF` (violeta).
+- **Campos:** azul noche en portada, cabeceras y tarjetas destacadas, con degradados sutiles hacia el
+  teal y textura de puntos; `#04121F` en la franja de aviso y el pie. Ondas decorativas solo en la portada.
+- **Acción:** botón de descarga teal `#087E80` con texto blanco (hover `#06696B`, más oscuro para
+  mantener 4,5:1). En la portada: principal blanco frío con texto azul noche; secundario con borde cian.
+- **Cian** solo para etiquetas, la palabra «Perú» del título y la cifra destacada; nunca en párrafos ni
+  sobre fondo claro. Menú activo: fondo `#DDF6F7` con texto `#06696B`.
+- **Mapa:** puntos cian, blancos y algún violeta; marcadores en dorado; tarjetas azul noche con borde cian tenue.
+- **Inicio (v8.1):** sin numeración 01/02/03; tarjetas sin contorno (separación por tono); «Cómo se organiza el país» como banda azul noche con cifras grandes; «Tres formas de consultar» como filas anchas sin icono (hover azul noche); banda de contacto en dos columnas.
+- **Gráficos:** teal `#087E80`, violeta `#786BFF` y dorado oscuro `#B7791F` (el dorado suave no tiene
+  contraste suficiente sobre blanco); años base `#9EE7E9`. Verde `#12805C` / rojo `#B42318` para aumento/disminución.
+
+---
+
+# Histórico · Sistema visual v7 (sustituido por la v8)
+
+> Paleta renovada el 26/11/2026 para que el sitio se vea menos institucional y más actual, sin perder
+> sobriedad. Sustituye a la v6 (índigo/violeta). Sigue evitando la terna azul/celeste del INEI y el
+> rojo de gob.pe. Estructura, tipografía y reglas de datos sin cambios.
+
+- **Marca:** logotipo con la silueta del Perú (`img/logo-datamuni.svg`, la misma del favicon) y el
+  nombre «DataMuni Perú».
+- **Campos:** petróleo `#0D2B2A` (hero, cabeceras, tarjetas destacadas); `#071C1C` en la franja de
+  aviso y el pie. Lienzo blanco, superficie `#F4F8F7`, chip `#E3F2EF`.
+- **Acción y datos:** verde azulado `#0B7A6E` (hover `#075E55`; 5,2:1 sobre blanco). Acento coral
+  `#E8613C` solo como punto, borde o cifra que cambia. Menta `#8EF0D2` para etiquetas sobre petróleo.
+- **Texto:** `#0F1F1E`, apoyo `#34484A`, notas `#4E6466`; sobre petróleo `#C5DCD8`.
+- **Datos:** categórica de 3 series verde azulado `#0B7A6E`, violeta `#6D5BD0` y coral `#E8613C`;
+  años base `#A8E9D9`; coroplético de población `#B5E8DE → #5CC6B4 → #159A89 → #0B6B60 → #063D38`.
+  El verde `#12805C` y el rojo `#B42318` se reservan para aumento y disminución.
+- **Atribución:** igual que en la v6.
+
+---
+
+# Histórico · Sistema visual v6 (sustituido por la v7)
 
 > Identidad de **DataMuni Perú**, proyecto personal e independiente (17/11/2026). Sustituye la paleta de la
 > v5: se abandona a propósito la terna azul/celeste del INEI para no reproducir su identidad gráfica, y

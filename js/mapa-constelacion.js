@@ -20,10 +20,10 @@ document.addEventListener('DOMContentLoaded', () => {
     const DX = 110;
     const DY = 20;
 
-    // Sobre el campo índigo: blancos y lilas, con un toque del verde azulado de
-    // referencia (identidad DataMuni Perú)
+    // Sobre el azul noche: cian y blancos, con un toque de violeta como complemento
+    // (identidad DataMuni Perú, v8)
     const COLORES = [
-        ['#FFFFFF', 30], ['#DDD3FF', 24], ['#A792F2', 26], ['#0E9F8E', 12], ['#EDE9FA', 8]
+        ['#FFFFFF', 16], ['#9EEFF0', 22], ['#32D6D9', 38], ['#786BFF', 14], ['#5FD3D6', 10]
     ];
     const bolsa = COLORES.flatMap(([c, peso]) => Array(peso).fill(c));
     const colorAzar = () => bolsa[Math.floor(Math.random() * bolsa.length)];

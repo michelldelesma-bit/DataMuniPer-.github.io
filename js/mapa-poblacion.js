@@ -13,7 +13,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Rampa de un solo tono violeta (identidad DataMuni Perú), de más a menos
     // población: del índigo oscuro al lila claro
-    const PALETA = ['#2A1B6B', '#4A31A8', '#6B4FD0', '#9A82E3', '#C7B9F2'];
+    const PALETA = ['#064E5A', '#087E80', '#1FA5A8', '#5FD3D6', '#B9EEF0'];
     // Rangos del INEI por nivel. El departamental tiene 26 ámbitos: Lima se divide en
     // Lima Metropolitana y Región Lima, y el Callao va aparte.
     const RANGOS = {

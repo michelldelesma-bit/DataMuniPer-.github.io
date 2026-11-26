@@ -189,15 +189,15 @@ const INDICADORES = {
 // Paleta categórica validada con el skill dataviz (validate_palette.js, todos los pares,
 // protan/deutan): azul INEI, naranja y celeste de referencia del INEI sobre fondo claro.
 const SERIES_REGIMEN = [
-    { campo: 'personal_276_mar', etiqueta: 'Decreto Legislativo N° 276', corto: 'D. Leg. 276', color: '#5B3CC4' },
-    { campo: 'personal_728_mar', etiqueta: 'Decreto Legislativo N° 728', corto: 'D. Leg. 728', color: '#E58A2B' },
-    { campo: 'personal_cas_mar', etiqueta: 'Contrato Administrativo de Servicios (CAS)', corto: 'CAS', color: '#0E9F8E' },
+    { campo: 'personal_276_mar', etiqueta: 'Decreto Legislativo N° 276', corto: 'D. Leg. 276', color: '#087E80' },
+    { campo: 'personal_728_mar', etiqueta: 'Decreto Legislativo N° 728', corto: 'D. Leg. 728', color: '#B7791F' },
+    { campo: 'personal_cas_mar', etiqueta: 'Contrato Administrativo de Servicios (CAS)', corto: 'CAS', color: '#786BFF' },
 ];
 
 const SERIES_MAQUINARIA = [
-    { etiqueta: 'Total', corto: 'Total', color: '#5B3CC4' },
-    { etiqueta: 'Operativo', corto: 'Operativo', color: '#0E9F8E' },
-    { etiqueta: 'No operativo', corto: 'No operativo', color: '#E58A2B' },
+    { etiqueta: 'Total', corto: 'Total', color: '#087E80' },
+    { etiqueta: 'Operativo', corto: 'Operativo', color: '#786BFF' },
+    { etiqueta: 'No operativo', corto: 'No operativo', color: '#B7791F' },
 ];
 
 const INDICADORES_MULTIPLES = {
