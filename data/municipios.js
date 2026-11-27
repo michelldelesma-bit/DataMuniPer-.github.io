@@ -16,6 +16,9 @@
 // por CORS en ese caso).
 
 (function () {
+    // Variante de la versión ligera: Estadísticas carga municipios_AAAA_stats.js
+    // (solo los campos que usa) con <script src="data/municipios.js" data-ligero="_stats">.
+    const SUFIJO_LIGERO = (document.currentScript && document.currentScript.dataset.ligero) || '_lite';
     const ANIOS = [2021, 2022, 2023, 2024, 2025, 2026];
     const ANIO_POR_DEFECTO = 2026;
 
@@ -80,7 +83,7 @@
 
     function cargarLigero(anio) {
         anio = Number(anio);
-        return cargarArchivo('data/municipios_' + anio + '_lite.js', 'municipios' + anio + 'Lite', cacheLigero, enVueloLigero, anio);
+        return cargarArchivo('data/municipios_' + anio + SUFIJO_LIGERO + '.js', 'municipios' + anio + 'Lite', cacheLigero, enVueloLigero, anio);
     }
 
     window.RENAMU = {

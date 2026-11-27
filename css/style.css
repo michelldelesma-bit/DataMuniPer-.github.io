@@ -3205,3 +3205,8 @@ h3.ficha-k { margin-bottom: 16px; font-family: var(--font-display); font-size: 1
 .serie-badge-dot { display: none; }
 /* Entradillas de cabecera alineadas a la izquierda (sin justificar, F22) */
 .page-header p { text-align: left; }
+
+/* Objetivos táctiles de al menos 24 px (WCAG 2.5.8): enlace de la franja superior y casilla del formulario */
+.topbar-links a { display: inline-flex; align-items: center; min-height: 24px; padding-block: 2px; }
+.form-check input[type="checkbox"] { width: 24px; height: 24px; flex: none; }
+.contact-details li[hidden] { display: none; }
