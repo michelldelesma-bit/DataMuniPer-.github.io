@@ -1,4 +1,25 @@
-# DataMuni Perú · Sistema visual v8 (vigente)
+# DataMuni Perú · Sistema visual v9 (vigente) · rediseño con Hallmark
+
+> 27/11/2026. Rediseño completo con la habilidad Hallmark v2.0.0, conservando la paleta v8 y las fuentes
+> (Archivo + Inter). El sello y las excepciones están en las primeras líneas de `css/style.css`.
+
+- **Sin etiquetas sobre los títulos** (ni «01 · …», ni mayúsculas pequeñas espaciadas): la información pasa al
+  título o a la primera frase. Navegación, botones, pies y rótulos en la letra del texto, sin mayúsculas forzadas.
+- **Monoespaciada solo para código y cifras de tabla** (`code`, `kbd`, columnas de códigos).
+- **Sin puntos medios ni rayas** en textos propios: «2021 a 2026», «Fuente: INEI, Registro…», «Total (2026)».
+  Los textos legales y de consentimiento no se tocan.
+- **Campos lisos:** portada, cabeceras y banda de cifras en azul noche sin degradados ni texturas; las ondas
+  de la portada son formas planas (pedidas por el autor).
+- **Portada (Stage):** titular, una frase y dos acciones; el tutorial como enlace de texto; el mapa de las
+  1 892 municipalidades es la firma visual.
+- **Pie como mástil:** el nombre grande sobre los enlaces.
+- **Colores:** todo color pasa por una variable de `:root` (también los que antes estaban sueltos, `--lit-*`).
+- **Transiciones** solo de color, fondo, borde, sombra, opacidad y transformación; respetan `prefers-reduced-motion`.
+- **Intocable:** el bloque de Power BI (iframe, reglas `.powerbi-*`, su texto).
+
+---
+
+# Histórico · Sistema visual v8 (sustituido por la v9)
 
 > 26/11/2026. Paleta azul noche / teal / cian, más tecnológica y menos institucional, a partir de una
 > imagen de referencia y una guía de diseño del autor. Sustituye a la v7. Estructura, tipografía y

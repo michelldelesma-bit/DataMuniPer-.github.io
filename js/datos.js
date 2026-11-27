@@ -89,7 +89,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     tabulados.forEach((card) => {
         const tema = card.querySelector('select');
-        tema.innerHTML = TEMAS.map(([n, , nombre]) => `<option value="${n}">${n} · ${nombre}</option>`).join('');
+        tema.innerHTML = TEMAS.map(([n, , nombre]) => `<option value="${n}">${n}. ${nombre}</option>`).join('');
         tema.addEventListener('change', () => actualizarTabulado(card, Number(select.value)));
     });
 

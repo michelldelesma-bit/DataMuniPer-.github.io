@@ -6,7 +6,7 @@
     <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://michellalex.goatcounter.com; font-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; script-src 'self'; connect-src 'self' https://michellalex.goatcounter.com">
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>DataMuni Perú | Consulta y visualización de datos públicos del RENAMU</title>
-    <meta name="description" content="DataMuni Perú: consulta y visualización de datos públicos del Registro Nacional de Municipalidades (RENAMU), publicados por el INEI. 1 892 municipalidades del Perú, 2021–2026. Proyecto personal e independiente.">
+    <meta name="description" content="DataMuni Perú: consulta y visualización de datos públicos del Registro Nacional de Municipalidades (RENAMU), publicados por el INEI. 1 892 municipalidades del Perú, 2021 a 2026. Proyecto personal e independiente.">
     <meta name="theme-color" content="#061B2D">
     <!-- Si el sitio cambia de dominio, actualiza michaeldm05.github.io aquí y en el
          resto de páginas, además de sitemap.xml y robots.txt. -->
@@ -14,14 +14,14 @@
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="DataMuni Perú">
     <meta property="og:locale" content="es_PE">
-    <meta property="og:title" content="DataMuni Perú | Datos públicos del RENAMU 2021–2026">
-    <meta property="og:description" content="Consulta y visualización de datos públicos del Registro Nacional de Municipalidades (RENAMU): 1 892 municipalidades del Perú, 2021–2026. Proyecto independiente; datos del INEI.">
+    <meta property="og:title" content="DataMuni Perú | Datos públicos del RENAMU 2021 a 2026">
+    <meta property="og:description" content="Consulta y visualización de datos públicos del Registro Nacional de Municipalidades (RENAMU): 1 892 municipalidades del Perú, 2021 a 2026. Proyecto independiente; datos del INEI.">
     <meta property="og:url" content="https://michaeldm05.github.io/index.html">
     <meta property="og:image" content="https://michaeldm05.github.io/og-image.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="DataMuni Perú | Datos públicos del RENAMU 2021–2026">
+    <meta name="twitter:title" content="DataMuni Perú | Datos públicos del RENAMU 2021 a 2026">
     <meta name="twitter:description" content="Consulta y visualización de datos públicos del RENAMU: 1 892 municipalidades del Perú. Proyecto independiente; datos del INEI.">
     <meta name="twitter:image" content="https://michaeldm05.github.io/og-image.png">
     <link rel="icon" href="favicon.svg?v=8" type="image/svg+xml">
@@ -56,7 +56,7 @@
             },
             {
                 "@type": "Dataset",
-                "name": "Registro Nacional de Municipalidades (RENAMU) 2021–2026",
+                "name": "Registro Nacional de Municipalidades (RENAMU) 2021 a 2026",
                 "description": "Datos generales, equipamiento y gestión de las municipalidades del Perú, levantados anualmente por el INEI. Reproducidos y visualizados por DataMuni Perú, proyecto independiente.",
                 "url": "https://michaeldm05.github.io/datos.html",
                 "isBasedOn": "https://www.gob.pe/inei",
@@ -83,7 +83,7 @@
     <!-- Franja de aviso: proyecto personal e independiente -->
     <div class="topbar">
         <div class="container topbar-inner">
-            <span class="topbar-org"><span class="topbar-dot" aria-hidden="true"></span>Proyecto personal e independiente · Datos públicos del INEI (RENAMU)</span>
+            <span class="topbar-org"><span>Proyecto personal e independiente</span><span>Datos públicos del INEI (RENAMU)</span></span>
             <span class="topbar-links"><a href="acerca.html">Acerca del proyecto</a></span>
         </div>
     </div>
@@ -115,23 +115,19 @@
     <section class="hero">
         <div class="container">
             <div class="hero-copy">
-                <span class="hero-eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span>Datos públicos del RENAMU · 2021–2026</span>
                 <h1>DataMuni <span class="hero-acento">Perú</span></h1>
                 <p>
-                    Consulta y visualización de datos públicos del Registro Nacional de Municipalidades (RENAMU),
-                    publicados por el INEI, sobre la gestión, el equipamiento y la transparencia de las
-                    <strong class="hero-cifra">1&nbsp;892</strong> municipalidades provinciales y distritales del Perú, de 2021 a 2026.
+                    Datos públicos del RENAMU sobre las <strong class="hero-cifra">1&nbsp;892</strong> municipalidades del Perú, de 2021 a 2026.
                 </p>
                 <div class="hero-actions">
                     <a href="dashboard.html" class="btn btn-primary">
                         Ver dashboard en Power BI
-                        <svg class="btn-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
                     </a>
                     <a href="datos.html" class="btn btn-outline">
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
                         Descargar datos
                     </a>
-                    <button type="button" class="btn btn-outline" data-tutorial>
+                    <button type="button" class="btn-enlace" data-tutorial>
                         <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
                         Ver tutorial (2 min)
                     </button>
@@ -186,19 +182,18 @@
         <div class="container">
             <div class="section-header">
                 <div>
-                    <span class="section-label">Ficha técnica 2026</span>
-                    <h2 class="section-title" id="ficha-titulo">Qué es el RENAMU y cuál es su objetivo</h2>
+                                        <h2 class="section-title" id="ficha-titulo">Ficha técnica del RENAMU 2026</h2>
                 </div>
                 <p class="section-subtitle">El Registro Nacional de Municipalidades (RENAMU) es el registro sistematizado e integrado de la información estadística de las municipalidades provinciales, distritales y las municipalidades de centro poblado.</p>
             </div>
 
             <div class="ficha-top">
                 <article class="ficha-objetivo">
-                    <span class="ficha-k">Objetivo general</span>
+                    <h3 class="ficha-k">Objetivo general</h3>
                     <p>Disponer de información estadística de las municipalidades provinciales, distritales y de centros poblados, a fin de generar indicadores municipales que sirvan de apoyo a la gestión regional y local para la planificación y la adecuada toma de decisiones.</p>
                 </article>
                 <article class="ficha-legal">
-                    <span class="ficha-k">Base legal</span>
+                    <h3 class="ficha-k">Base legal</h3>
                     <ol class="ficha-legal-list">
                         <li><strong>Ley N.º&nbsp;27563</strong><span class="ficha-fecha">25 nov. 2001</span><span>Crea el Registro Nacional de Municipalidades a cargo del INEI.</span><a class="ficha-pdf" href="docs/Ley_27563.pdf" download aria-label="Descargar la Ley N.º 27563 en PDF"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Descargar PDF</a></li>
                         <li><strong>D.&nbsp;S. N.º&nbsp;033-2002-PCM</strong><span class="ficha-fecha">12 may. 2002</span><span>Aprueba el Reglamento del RENAMU y el Directorio Nacional de Municipalidades de Centros Poblados (DINAMUCEP).</span><a class="ficha-pdf" href="docs/DS_033-2002-PCM.pdf" download aria-label="Descargar el D. S. N.º 033-2002-PCM en PDF"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg> Descargar PDF</a></li>
@@ -222,7 +217,7 @@
                 </div>
                 <div class="ficha-dato">
                     <dt>Periodo de ejecución</dt>
-                    <dd><b>01 abr. – 08 may. 2026</b><p>Según la <span class="nowrap">R.&nbsp;J. N.º&nbsp;077-2026-INEI</span>.</p></dd>
+                    <dd><b>01 abr. al 08 may. 2026</b><p>Según la <span class="nowrap">R.&nbsp;J. N.º&nbsp;077-2026-INEI</span>.</p></dd>
                 </div>
                 <div class="ficha-dato">
                     <dt>Periodicidad</dt>
@@ -252,11 +247,11 @@
                         <p class="ficha-form-total"><b>104</b>preguntas</p>
                     </header>
                     <ul class="ficha-modulos" style="--total:104">
-                        <li style="--n:10"><span>I · Datos generales de la municipalidad</span><b>10</b></li>
-                        <li style="--n:8"><span>II · Equipamiento y TIC</span><b>8</b></li>
-                        <li style="--n:5"><span>III · Recursos humanos</span><b>5</b></li>
-                        <li style="--n:19"><span>IV · Competencias y funciones</span><b>19</b></li>
-                        <li style="--n:62"><span>V · Servicios públicos locales</span><b>62</b></li>
+                        <li style="--n:10"><span>I. Datos generales de la municipalidad</span><b>10</b></li>
+                        <li style="--n:8"><span>II. Equipamiento y TIC</span><b>8</b></li>
+                        <li style="--n:5"><span>III. Recursos humanos</span><b>5</b></li>
+                        <li style="--n:19"><span>IV. Competencias y funciones</span><b>19</b></li>
+                        <li style="--n:62"><span>V. Servicios públicos locales</span><b>62</b></li>
                     </ul>
                 </article>
                 <article class="ficha-form">
@@ -267,10 +262,10 @@
                         <p class="ficha-form-total"><b>23</b>preguntas</p>
                     </header>
                     <ul class="ficha-modulos" style="--total:23">
-                        <li style="--n:10"><span>I · Datos generales del centro poblado</span><b>10</b></li>
-                        <li style="--n:7"><span>II · Personal, internet y servicios</span><b>7</b></li>
-                        <li style="--n:2"><span>III · Ingresos y gastos</span><b>2</b></li>
-                        <li style="--n:4"><span>IV · Vía de acceso y ámbito geográfico</span><b>4</b></li>
+                        <li style="--n:10"><span>I. Datos generales del centro poblado</span><b>10</b></li>
+                        <li style="--n:7"><span>II. Personal, internet y servicios</span><b>7</b></li>
+                        <li style="--n:2"><span>III. Ingresos y gastos</span><b>2</b></li>
+                        <li style="--n:4"><span>IV. Vía de acceso y ámbito geográfico</span><b>4</b></li>
                     </ul>
                 </article>
             </div>
@@ -297,7 +292,7 @@
                     </ul>
                 </article>
                 <aside class="ficha-productos">
-                    <a class="ficha-k ficha-k-link" href="https://proyectos.inei.gob.pe/microdatos/" target="_blank" rel="noopener">Productos <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M8 7h9v9"/></svg></a>
+                    <a class="ficha-k ficha-k-link" href="https://proyectos.inei.gob.pe/microdatos/" target="_blank" rel="noopener">Productos</a>
                     <ul>
                         <li>Cuadros estadísticos a nivel departamental, distrital y de centro poblado.</li>
                         <li>Base de datos en SPSS, STATA y CSV.</li>
@@ -308,7 +303,7 @@
                     <p class="ficha-fuente">Fuente: Registro Nacional de Municipalidades (RENAMU).</p>
                 </aside>
             </div>
-            <p class="filter-hint">Fuente: INEI – Ficha Técnica del Registro Nacional de Municipalidades (RENAMU) 2026. Resumen elaborado por un proyecto independiente.</p>
+            <p class="filter-hint">Fuente: INEI, Ficha Técnica del Registro Nacional de Municipalidades (RENAMU) 2026. Resumen elaborado por un proyecto independiente.</p>
         </div>
     </section>
 
@@ -317,8 +312,7 @@
         <div class="container">
             <div class="section-header section-header--solo">
                 <div>
-                    <span class="section-label">Organización territorial</span>
-                    <h2 class="section-title" id="cifras">Cómo se organiza el país</h2>
+                                        <h2 class="section-title" id="cifras">Cómo se organiza el país</h2>
                 </div>
             </div>
             <div class="stats-grid">
@@ -352,7 +346,7 @@
                     <li><span class="split-swatch split-dist" aria-hidden="true"></span>Distritales (89,6&nbsp;%)</li>
                 </ul>
             </div>
-            <p class="filter-hint">Fuente: INEI – Registro Nacional de Municipalidades (RENAMU). Procesamiento y visualización: proyecto independiente.</p>
+            <p class="filter-hint">Fuente: INEI, Registro Nacional de Municipalidades (RENAMU). Procesamiento y visualización: proyecto independiente.</p>
         </div>
     </section>
 
@@ -361,8 +355,7 @@
         <div class="container">
             <div class="section-header section-header--solo">
                 <div>
-                    <span class="section-label">Acceso al registro</span>
-                    <h2 class="section-title" id="consulta">Tres formas de consultar el registro</h2>
+                                        <h2 class="section-title" id="consulta">Tres formas de consultar el registro</h2>
                 </div>
             </div>
             <div class="features-grid">
@@ -373,7 +366,7 @@
                     </span>
                     <h3>Dashboard en Power BI</h3>
                     <p>Indicadores con gráficos dinámicos y filtros por año, departamento y tipo.</p>
-                    <span class="feature-card-cta">Abrir el dashboard<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+                    <span class="feature-card-cta">Abrir el dashboard</span>
                 </a>
                 <a href="dashboard.html#directorio" class="feature-card">
                     <span class="feature-card-top">
@@ -382,7 +375,7 @@
                     </span>
                     <h3>Directorio de municipalidades</h3>
                     <p>Busca por ubigeo, departamento, provincia, distrito o nombre del alcalde.</p>
-                    <span class="feature-card-cta">Buscar municipalidad<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+                    <span class="feature-card-cta">Buscar municipalidad</span>
                 </a>
                 <a href="datos.html" class="feature-card">
                     <span class="feature-card-top">
@@ -391,7 +384,7 @@
                     </span>
                     <h3>Descarga de datos</h3>
                     <p>Las bases en SPSS y CSV, los tabulados distritales y departamentales, y el diccionario en PDF.</p>
-                    <span class="feature-card-cta">Descargar datos<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></span>
+                    <span class="feature-card-cta">Descargar datos</span>
                 </a>
             </div>
         </div>
@@ -403,8 +396,7 @@
         <div class="container">
             <div class="section-header">
                 <div>
-                    <span class="section-label">Censos Nacionales 2025</span>
-                    <h2 class="section-title">Población total</h2>
+                                        <h2 class="section-title">Población total</h2>
                 </div>
                 <p class="section-subtitle">Cambia entre la vista departamental y la distrital, elige un departamento, busca un distrito o haz clic en el mapa para ver su ficha.</p>
             </div>
@@ -412,11 +404,11 @@
                 <aside class="pob-panel">
                     <div class="pob-box pob-box--dest">
                         <div class="pob-eyebrow" id="pobAmbito">Perú</div>
-                        <div class="pob-big" id="pobTotal">—</div>
+                        <div class="pob-big" id="pobTotal">…</div>
                         <div class="pob-sub">Población total</div>
                         <div class="pob-row2">
-                            <div><b id="pobH">—</b><span>Hombres</span></div>
-                            <div><b id="pobM">—</b><span>Mujeres</span></div>
+                            <div><b id="pobH">…</b><span>Hombres</span></div>
+                            <div><b id="pobM">…</b><span>Mujeres</span></div>
                         </div>
                     </div>
                     <div class="pob-box pob-ctl">
@@ -455,7 +447,7 @@
                     <div class="pob-tip" id="pobTip" hidden></div>
                 </div>
             </div>
-            <p class="filter-hint">Fuente: INEI – Censos Nacionales 2025 (población total). Límites distritales: peru-geojson. Procesamiento y visualización: proyecto independiente.</p>
+            <p class="filter-hint">Fuente: INEI, Censos Nacionales 2025 (población total). Límites distritales: peru-geojson. Procesamiento y visualización: proyecto independiente.</p>
             <p class="pob-nota pob-nota--pie">¹ Comprende los 43 distritos de la provincia de Lima.</p>
             <p class="pob-nota pob-nota--pie">² Comprende las provincias de Barranca, Cajatambo, Canta, Cañete, Huaral, Huarochirí, Huaura, Oyón y Yauyos.</p>
             <p class="pob-nota pob-nota--pie">La densidad se calcula con la superficie de los distritos (población entre densidad distrital).</p>
@@ -472,7 +464,7 @@
                     <p>Escríbeme para consultas sobre este sitio, reportes de error o sugerencias. Para información o trámites oficiales del RENAMU, acude al INEI.</p>
                 </div>
                 <div class="cta-band-actions">
-                    <a href="contacto.html" class="btn btn-primary">Escribir al autor<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg></a>
+                    <a href="contacto.html" class="btn btn-primary">Escribir al autor</a>
                     <a href="datos.html#diccionario" class="btn btn-outline">Ver diccionario de datos</a>
                 </div>
             </div>
@@ -506,7 +498,7 @@
                 </div>
             </div>
             <div class="footer-bottom">
-                <span>Proyecto personal e independiente, sin vinculación institucional con el INEI. Datos: INEI – Registro Nacional de Municipalidades (RENAMU). © 2026 Michell Delesma Montesinos.</span>
+                <span>Proyecto personal e independiente, sin vinculación institucional con el INEI. Datos: INEI, Registro Nacional de Municipalidades (RENAMU). © 2026 Michell Delesma Montesinos.</span>
                 <nav aria-label="Información legal">
                     <ul class="footer-legal">
                         <li><a href="privacidad.html">Privacidad</a></li>

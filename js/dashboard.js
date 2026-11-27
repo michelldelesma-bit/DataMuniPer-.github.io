@@ -60,7 +60,7 @@ const DIRECTORIO_POR_ANIO = {
     2026: {
         url: 'https://cdn.www.gob.pe/uploads/document/file/9915971/8058591-cuadros-excel-directorio-nacional-de-gobiernos-regionales-municipalidades-provinciales-distritales-y-de-centros-poblados-2026.zip?v=1778013297',
         titulo: 'Cuadros Excel del Directorio Nacional de Gobiernos Regionales, Municipalidades Provinciales, Distritales y de Centros Poblados 2026 (ZIP). Enlace externo al sitio del INEI (gob.pe)',
-        texto: 'Descargar directorio oficial (sitio del INEI / gob.pe) ↗',
+        texto: 'Descargar directorio oficial (sitio del INEI / gob.pe)',
     },
 };
 [2021, 2022, 2023, 2024, 2025].forEach((a) => {
@@ -68,7 +68,7 @@ const DIRECTORIO_POR_ANIO = {
         url: `descargas/directorio/directorio_f01_${a}.xlsx`,
         nombre: `Directorio F01. Municipalidades Provinciales y Distritales - ${a}.xlsx`,
         titulo: `Directorio F01. Municipalidades Provinciales y Distritales - ${a} (Excel). Archivo publicado por el INEI`,
-        texto: 'Descargar directorio (Excel · archivo del INEI)',
+        texto: 'Descargar directorio (Excel, archivo del INEI)',
     };
 });
 
@@ -145,8 +145,8 @@ function mostrarNotaDirectorio(dir) {
     if (!nota) return;
     nota.hidden = false;
     nota.textContent = dir
-        ? `${dir.nota || `Directorio actualizado al ${dir.fecha}.`} Fuente: INEI – Directorio F01 de Municipalidades Provinciales y Distritales ${dir.anio}. Procesamiento y visualización: proyecto independiente.`
-        : 'Fuente: INEI – Registro Nacional de Municipalidades (RENAMU). Procesamiento y visualización: proyecto independiente.';
+        ? `${dir.nota || `Directorio actualizado al ${dir.fecha}.`} Fuente: INEI, Directorio F01 de Municipalidades Provinciales y Distritales ${dir.anio}. Procesamiento y visualización: proyecto independiente.`
+        : 'Fuente: INEI, Registro Nacional de Municipalidades (RENAMU). Procesamiento y visualización: proyecto independiente.';
 }
 
 let cargaVigente = 0;
@@ -205,7 +205,7 @@ function poblarStats() {
     };
 
     if (!total) {
-        ['totalMuni', 'totalDept', 'totalProvConst', 'promedioPCs', 'pctPortal'].forEach((id) => set(id, '—'));
+        ['totalMuni', 'totalDept', 'totalProvConst', 'promedioPCs', 'pctPortal'].forEach((id) => set(id, '…'));
         return;
     }
 
@@ -324,12 +324,12 @@ function renderTabla() {
             <td>${escaparHtml(tituloCaso(d.provincia))}</td>
             <td class="cell-strong">${escaparHtml(tituloCaso(d.distrito))}</td>
             <td><span class="pill ${esProvincial ? 'pill-blue' : 'pill-soft'}">${escaparHtml(tipo)}</span></td>
-            <td>${escaparHtml(tituloCaso(d.nombre_alcalde)) || '—'}</td>
-            <td>${escaparHtml(d.sexo_alcalde) || '—'}</td>
-            <td>${escaparHtml(d.direccion) || '—'}</td>
-            <td class="mono">${escaparHtml(d.codigo_ciudad) || '—'}</td>
-            <td class="mono">${escaparHtml(d.telefonos) || '—'}</td>
-            <td class="mono">${escaparHtml((d.correo || '').toLowerCase()) || '—'}</td>
+            <td>${escaparHtml(tituloCaso(d.nombre_alcalde)) || 'Sin dato'}</td>
+            <td>${escaparHtml(d.sexo_alcalde) || 'Sin dato'}</td>
+            <td>${escaparHtml(d.direccion) || 'Sin dato'}</td>
+            <td class="mono">${escaparHtml(d.codigo_ciudad) || 'Sin dato'}</td>
+            <td class="mono">${escaparHtml(d.telefonos) || 'Sin dato'}</td>
+            <td class="mono">${escaparHtml((d.correo || '').toLowerCase()) || 'Sin dato'}</td>
         </tr>`;
     }).join('');
 }
